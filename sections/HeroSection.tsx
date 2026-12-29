@@ -32,16 +32,16 @@ export default function HeroSection() {
          
           <div className="flex flex-wrap items-center gap-3">
             <h1 className="text-xl sm:text-2xl font-medium text-black">
-              I'm Ready For Job as
+              Just a guy who loves
             </h1>
 
             <div className="overflow-hidden h-[30px] flex items-center">
               <RotatingText
                 texts={[
-                  "Web Developer",
-                  "Machine Learning",
-                  "Arduino",
-                  "UI Design",
+                  "Programming",
+                  "Problem Solving",
+                  "Innovation",
+                  "Technology",
                 ]}
                 mainClassName="px-4 py-1 bg-[#FF0000] text-white rounded-md font-semibold"
                 staggerFrom="last"
@@ -80,7 +80,7 @@ export default function HeroSection() {
 
          
           <BlurText
-            text="Junior Software Engineer dengan pengalaman dalam pengembangan web, Python, dan machine learning. Fokus pada solusi yang efisien dan scalable."
+            text="A curious mind who loves solving problems, exploring technology, and turning ideas into practical solutions. Always learning, experimenting, and building things that make sense."
             delay={150}
             animateBy="words"
             direction="top"

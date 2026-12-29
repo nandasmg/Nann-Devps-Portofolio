@@ -59,9 +59,9 @@ export default function AboutSection() {
           </h2>
 
           <BlurText
-            text="Saya adalah mahasiswa Informatika yang berfokus pada
-            pengembangan perangkat lunak dan teknologi digital. Tertarik
-            pada sistem, struktur data, dan arsitektur aplikasi modern."
+            text="I'm an Informatics student passionate about software engineering and
+             digital technology. Fascinated by systems, data structures, and the architecture
+             behind modern applications."
             delay={200}
             animateBy="words"
             direction="top"

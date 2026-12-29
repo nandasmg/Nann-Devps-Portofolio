@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Nann Dev",
-  description: "Portofolio Ananda Putra - Junior Software Engineer",
+  title: "forbiddenseed ",
+  description: "Webortofolio Ananda Putra Simangunsong - Junior Software Engineer",
 };
 
 export default function RootLayout({

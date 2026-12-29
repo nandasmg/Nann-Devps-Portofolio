@@ -21,7 +21,7 @@ export default function Header({ active }: HeaderProps) {
           href="#home"
           className="text-xl font-bold text-[#FF0000] cursor-pointer"
         >
-          Nann Dev <span className="text-black">{'</>'}</span>
+          forbiddenseed <span className="text-black">{'</>'}</span>
         </a>
         
         </h1>
